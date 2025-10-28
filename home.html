@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Web Hub</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav>
+    <h1>🌐 My Web Hub</h1>
+    <button id="logout">🔒 Lock</button>
+  </nav>
+
+  <div class="container">
+    <h2>My Domains</h2>
+    <div id="domains"></div>
+
+    <div class="menu">
+      <h3>Add New Domain</h3>
+      <input id="domainName" placeholder="Domain name (e.g. Jobs)" />
+      <button onclick="addDomain()">Add Domain</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lock Page | My Web Hub</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="center">
+  <div class="lock-box">
+    <h2>🔐 Enter Password</h2>
+    <input type="password" id="passwordInput" placeholder="Enter password" />
+    <button onclick="unlock()">Unlock</button>
+  </div>
+
+  <script>
+    const PASSWORD = "mySecret123"; // change this
+    function unlock() {
+      const input = document.getElementById("passwordInput").value;
+      if (input === PASSWORD) {
+        localStorage.setItem("auth", "true");
+        window.location = "home.html";
+      } else {
+        alert("❌ Incorrect password!");
+      }
+    }
+  </script>
+</body>
+</html>
